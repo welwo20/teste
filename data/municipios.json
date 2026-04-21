@@ -1,0 +1,26 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "3302205",
+      "properties": {
+        "id": "3302205",
+        "name": "Itaperuna",
+        "description": "Município de Itaperuna - Foco do Projeto Luz na Cidade"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-41.885, -21.200],
+            [-41.890, -21.210],
+            [-41.900, -21.205],
+            [-41.895, -21.190],
+            [-41.885, -21.200]
+          ]
+        ]
+      }
+    }
+  ]
+}
