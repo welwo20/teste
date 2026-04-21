@@ -1,0 +1,16 @@
+# Interface Web
+streamlit
+
+# Mapas e Visualização Geospacial
+folium
+streamlit-folium
+branca
+
+# Manipulação de Dados
+pandas
+
+# Armazenamento de Dados
+st-gsheets-connection
+
+#Busca de coordenadas
+streamlit-js-eval
